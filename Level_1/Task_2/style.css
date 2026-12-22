@@ -1,0 +1,142 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f4ff;
+    color: #222;
+}
+
+/* Header */
+
+header {
+    background: #151b3d;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 12px;
+    font-size: 32px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+}
+
+/* Cards */
+
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    color: #3548c9;
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Buttons */
+
+button {
+    background: #536dfe;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+/* Greeting Message */
+
+#greetingMessage {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eef0ff;
+    color: #3548c9;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    display: none;
+}
+
+/* Calculator Inputs */
+
+input {
+    padding: 12px;
+    margin: 5px;
+    width: 220px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Calculator Result */
+
+#result {
+    margin-top: 20px;
+    color: #3548c9;
+}
+
+/* Footer */
+
+footer {
+    background: #151b3d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    input {
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+}
