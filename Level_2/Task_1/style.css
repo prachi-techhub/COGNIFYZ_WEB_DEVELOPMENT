@@ -1,0 +1,148 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f6fc;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+/* Header */
+
+.main-header {
+    background: linear-gradient(135deg, #151b3d, #536dfe);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.main-header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.main-header p {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.main-header span {
+    font-size: 14px;
+    color: #dce2ff;
+}
+
+/* Section Headings */
+
+.section-title {
+    text-align: center;
+    color: #151b3d;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+/* Bulma Card */
+
+.custom-card {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.custom-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.custom-card img {
+    object-fit: cover;
+}
+
+.custom-card h3 {
+    color: #3548c9;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.custom-card p {
+    line-height: 1.7;
+}
+
+/* Bootstrap Grid Section */
+
+.bootstrap-section {
+    padding: 60px 0;
+    background: white;
+}
+
+.grid-card {
+    background: #f1f4ff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    border: 1px solid #e0e5ff;
+    transition: 0.3s;
+}
+
+.grid-card:hover {
+    transform: translateY(-5px);
+    background: #e7ebff;
+}
+
+.grid-card h3 {
+    color: #3548c9;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.grid-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Footer */
+
+.footer-section {
+    background: #151b3d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer-section p {
+    margin: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .main-header h1 {
+        font-size: 29px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .bootstrap-section {
+        padding: 40px 0;
+    }
+
+}
