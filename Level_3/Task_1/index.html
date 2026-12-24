@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pixora | Creative Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Pix<span>ora.</span></div>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <p class="tagline">EXPLORE THE BEAUTY AROUND YOU</p>
+
+        <h1>Every Picture Tells a Story.</h1>
+
+        <p>
+            Discover beautiful moments captured through
+            the lens of creativity and imagination.
+        </p>
+
+        <a href="#gallery" class="explore-btn">
+            Explore Gallery ↓
+        </a>
+
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-heading">
+            <span>OUR COLLECTION</span>
+            <h2>Explore Our Gallery</h2>
+            <p>Click any image to view it in full size.</p>
+        </div>
+
+        <!-- Main Image Viewer -->
+        <div class="viewer">
+
+            <button class="nav-btn" id="prevBtn"
+                    aria-label="Previous image">❮</button>
+
+            <img id="mainImage"
+                 src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                 alt="Mountain landscape">
+
+            <button class="nav-btn" id="nextBtn"
+                    aria-label="Next image">❯</button>
+
+        </div>
+
+        <h3 id="imageTitle">Mountain Escape</h3>
+
+        <p id="imageCounter">1 / 6</p>
+
+        <!-- Slideshow Controls -->
+        <div class="controls">
+
+            <button id="playBtn">▶ Start Slideshow</button>
+
+            <button id="pauseBtn">⏸ Pause Slideshow</button>
+
+        </div>
+
+        <!-- Thumbnail Gallery -->
+        <div class="thumbnail-container">
+
+            <img class="thumbnail active"
+                 src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=300"
+                 data-index="0" alt="Mountain">
+
+            <img class="thumbnail"
+                 src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=300"
+                 data-index="1" alt="Nature">
+
+            <img class="thumbnail"
+                 src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=300"
+                 data-index="2" alt="Ocean">
+
+            <img class="thumbnail"
+                 src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=300"
+                 data-index="3" alt="Sunrise">
+
+            <img class="thumbnail"
+                 src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300"
+                 data-index="4" alt="Forest">
+
+            <img class="thumbnail"
+                 src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=300"
+                 data-index="5" alt="Mountains">
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About Pixora</h2>
+
+        <p>
+            Pixora is a creative image gallery designed to
+            showcase beautiful photographs through an
+            interactive and responsive experience.
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Pixora. Created as part of
+            Cognifyz Technologies Web Development Internship.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

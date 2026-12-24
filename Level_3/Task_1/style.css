@@ -1,0 +1,322 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #20243a;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background: #151b3d;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #8296ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #8296ff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #e7ebff, #ffffff);
+}
+
+.tagline {
+    color: #536dfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    margin: 20px 0;
+    color: #151b3d;
+}
+
+.hero p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #536dfe;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.explore-btn:hover {
+    background: #3548c9;
+}
+
+/* GALLERY SECTION */
+
+.gallery-section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-heading span {
+    color: #536dfe;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    color: #151b3d;
+}
+
+.section-heading p {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* MAIN IMAGE VIEWER */
+
+.viewer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.viewer img {
+    width: 85%;
+    height: 430px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.nav-btn {
+    background: #151b3d;
+    color: white;
+    border: none;
+    padding: 13px 17px;
+    font-size: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.nav-btn:hover {
+    background: #536dfe;
+}
+
+#imageTitle {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #151b3d;
+}
+
+#imageCounter {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* SLIDESHOW CONTROLS */
+
+.controls {
+    margin: 20px 0 35px;
+}
+
+.controls button {
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    background: #536dfe;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: #3548c9;
+}
+
+/* THUMBNAILS */
+
+.thumbnail-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.thumbnail {
+    width: 125px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    opacity: 0.6;
+    border: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.thumbnail:hover,
+.thumbnail.active {
+    opacity: 1;
+    border-color: #536dfe;
+    transform: scale(1.04);
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 65px 15%;
+    text-align: center;
+    background: #e7ebff;
+}
+
+.about h2 {
+    font-size: 30px;
+    color: #151b3d;
+    margin-bottom: 18px;
+}
+
+.about p {
+    color: #555;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #151b3d;
+    color: white;
+    text-align: center;
+    padding: 22px 15px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .navbar ul {
+        gap: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .gallery-section {
+        padding: 50px 4%;
+    }
+
+    .viewer img {
+        height: 300px;
+    }
+
+    .nav-btn {
+        padding: 10px 12px;
+    }
+
+    .thumbnail {
+        width: 95px;
+        height: 70px;
+    }
+
+    .about {
+        padding: 45px 8%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 60px 15px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .viewer {
+        gap: 5px;
+    }
+
+    .viewer img {
+        width: 78%;
+        height: 230px;
+    }
+
+    .nav-btn {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .thumbnail {
+        width: 85px;
+        height: 65px;
+    }
+
+    .controls button {
+        font-size: 12px;
+    }
+
+}
